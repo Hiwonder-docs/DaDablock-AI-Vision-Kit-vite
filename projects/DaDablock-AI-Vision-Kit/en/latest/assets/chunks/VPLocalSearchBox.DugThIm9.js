@@ -2,8 +2,8 @@ var __defProp = Object.defineProperty;
 var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
 var __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "symbol" ? key + "" : key, value);
 import { V as __vitePreload, q as watch, an as tryOnScopeDispose, h as computed, ao as toValue, ap as toArray, aq as unrefElement, ar as notNullish, G as shallowRef, d as defineComponent, as as computedAsync, p as ref, at as useSessionStorage, au as useLocalStorage, s as watchEffect, av as watchDebounced, v as onMounted, P as nextTick, O as onKeyStroke, aw as useRouter, ax as useEventListener, W as useScrollLock, R as inBrowser, $ as onBeforeUnmount, o as openBlock, b as createBlock, j as createBaseVNode, a0 as withModifiers, k as unref, a3 as withDirectives, a4 as vModelText, ay as isRef, c as createElementBlock, n as normalizeClass, e as createCommentVNode, B as renderList, F as Fragment, a as createTextVNode, t as toDisplayString, a2 as Teleport, az as markRaw, aA as createApp, ac as dataSymbol, ah as pathToFile, aB as escapeRegExp, _ as _export_sfc } from "./framework.Bk9uEClz.js";
-import { u as useData, c as createSearchTranslate } from "./theme.DRFfim0b.js";
-const localSearchIndex = { "root": () => __vitePreload(() => import("./@localSearchIndexroot.d_wFuA97.js"), true ? [] : void 0) };
+import { u as useData, c as createSearchTranslate } from "./theme.Dlip7KwM.js";
+const localSearchIndex = { "root": () => __vitePreload(() => import("./@localSearchIndexroot.Dsn6IFDH.js"), true ? [] : void 0) };
 /*!
 * tabbable 6.4.0
 * @license MIT, https://github.com/focus-trap/tabbable/blob/master/LICENSE
@@ -5336,7 +5336,7 @@ const _sfc_main = /* @__PURE__ */ defineComponent({
     };
   }
 });
-const VPLocalSearchBox = /* @__PURE__ */ _export_sfc(_sfc_main, [["__scopeId", "data-v-42e65fb9"]]);
+const VPLocalSearchBox = /* @__PURE__ */ _export_sfc(_sfc_main, [["__scopeId", "data-v-ce626c7c"]]);
 export {
   VPLocalSearchBox as default
 };
